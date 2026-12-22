@@ -1,0 +1,64 @@
+/* 樣式已經寫好，今天不用改。想改顏色可以動 :root 的變數。 */
+:root {
+  --paper: #fffaf0;
+  --ink: #2b2118;
+  --mute: #7a6a58;
+  --red: #c0392b;
+  --green: #1e8449;
+  --amber: #b9770e;
+  --line: #ead9bf;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.7 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+.hero {
+  padding: 48px 20px 32px;
+  text-align: center;
+  background: repeating-linear-gradient(90deg, #fbe9cc 0 24px, #fff3df 24px 48px);
+  border-bottom: 4px solid var(--red);
+}
+.eyebrow { margin: 0; color: var(--mute); letter-spacing: 0.2em; }
+h1 { margin: 4px 0 20px; font-size: clamp(32px, 8vw, 52px); }
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #fff;
+  border: 2px solid var(--line);
+  font-size: 20px;
+}
+.dot { width: 14px; height: 14px; border-radius: 50%; background: var(--mute); }
+.status.open .dot { background: var(--green); }
+.status.closing-soon .dot { background: var(--amber); }
+.status.closed .dot,
+.status.day-off .dot,
+.status.before-open .dot { background: var(--red); }
+.status.open { border-color: var(--green); }
+.status.closing-soon { border-color: var(--amber); }
+.today-line { margin: 14px 0 0; color: var(--mute); }
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  display: grid;
+  gap: 20px;
+}
+@media (min-width: 720px) { main { grid-template-columns: 1fr 1fr; } }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; }
+h2 { margin: 0 0 8px; font-size: 20px; }
+.hours { list-style: none; margin: 0; padding: 0; }
+.hours li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--line);
+}
+.hours li:last-child { border-bottom: 0; }
+.hours li.today { font-weight: 700; color: var(--red); }
+footer { text-align: center; color: var(--mute); font-size: 14px; padding: 8px 20px 40px; }

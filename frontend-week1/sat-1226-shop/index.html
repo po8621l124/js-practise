@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>巷口七號柑仔店</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">從小吃到大的味道</p>
+    <h1 id="shop-name">巷口七號柑仔店</h1>
+    <div id="status" class="status">
+      <span class="dot" aria-hidden="true"></span>
+      <strong id="status-text">載入中…</strong>
+    </div>
+    <p id="today" class="today-line"></p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>跨年和過年營業時間</h2>
+      <ul id="special" class="hours"></ul>
+    </section>
+
+    <section class="card">
+      <h2>平常營業時間</h2>
+      <ul id="weekly" class="hours"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p id="shop-info"></p>
+  </footer>
+
+  <!-- type="module" 才能用 import。要用 node serve.js sat-1226-shop 開，不能直接雙擊打開。 -->
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

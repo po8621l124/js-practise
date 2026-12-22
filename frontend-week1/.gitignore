@@ -1,0 +1,4 @@
+_solutions/
+node_modules/
+.DS_Store
+*.zip

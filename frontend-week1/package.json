@@ -1,0 +1,15 @@
+{
+  "name": "frontend-week1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "第 1 週：現代 JS 與 Git 的練習題和起始檔",
+  "scripts": {
+    "mon": "node --test mon-1221/ex01.test.js mon-1221/ex02.test.js mon-1221/ex03.test.js",
+    "mon3": "node --test mon-1221/ex03.test.js",
+    "wed": "node --test wed-1223/ex03.test.js",
+    "sat": "node --test sat-1226-shop/status.test.js",
+    "shop": "node serve.js sat-1226-shop"
+  },
+  "engines": { "node": ">=20" }
+}
